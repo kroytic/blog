@@ -1,19 +1,26 @@
 {
-  "name": "rauchg-blog",
-  "description": "rauchg.com (blog)",
-  "dependencies": {
-    "comma-number": "^2.0.0",
-    "firebase": "^4.3.0",
-    "isomorphic-fetch": "^2.2.1",
-    "load-script": "^1.0.0",
-    "next": "^8.0.4-canary.30",
-    "nprogress": "^0.2.0",
-    "react": "^16.4.1",
-    "react-dom": "^16.4.1",
-    "react-youtube": "^7.4.0"
-  },
+  "name": "blog",
+  "version": "0.1.0",
+  "private": true,
   "scripts": {
-    "dev": "next",
-    "now-build": "next build && next export -o dist && ./scripts/build-atom > dist/atom"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "next": "16.2.10",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.10",
+    "tailwindcss": "^4",
+    "typescript": "^5"
   }
 }

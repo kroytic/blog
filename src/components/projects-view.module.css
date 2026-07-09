@@ -1,0 +1,60 @@
+.termHeading {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.termEntry {
+  display: block;
+  margin-bottom: 22px;
+  text-decoration: none;
+  color: var(--text);
+}
+
+.termEntryHead {
+  color: var(--text);
+}
+
+.termEntry:hover .termEntryHead {
+  color: var(--accent);
+}
+
+.termEntryDesc {
+  color: var(--text-dim);
+  font-size: 13px;
+  margin: 4px 0 0;
+}
+
+.edHeading {
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 400;
+  margin: 0 0 36px;
+}
+
+.edEntry {
+  display: block;
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
+  text-decoration: none;
+  color: var(--text);
+}
+
+.edEntry:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.edEntryTitle {
+  font-size: 16px;
+}
+
+.edEntry:hover .edEntryTitle {
+  color: var(--accent);
+}
+
+.edEntryDesc {
+  display: block;
+  color: var(--muted);
+  font-size: 13.5px;
+  margin-top: 4px;
+}

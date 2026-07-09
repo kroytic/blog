@@ -1,0 +1,65 @@
+.termBack {
+  display: inline-block;
+  color: var(--muted);
+  font-size: 13px;
+  text-decoration: none;
+  margin-bottom: 24px;
+}
+
+.termBack:hover {
+  color: var(--accent);
+}
+
+.termMeta {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.termTitle {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--text);
+  margin: 0 0 26px;
+}
+
+.termBody p {
+  color: var(--text-dim);
+  line-height: 1.75;
+  max-width: 62ch;
+  margin: 0 0 20px;
+}
+
+.edBack {
+  display: inline-block;
+  color: var(--muted);
+  font-size: 13px;
+  text-decoration: none;
+  margin-bottom: 40px;
+}
+
+.edBack:hover {
+  color: var(--accent);
+}
+
+.edMeta {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.edTitle {
+  font-family: var(--font-display);
+  font-size: 34px;
+  font-weight: 400;
+  margin: 0 0 34px;
+  text-wrap: balance;
+}
+
+.edBody p {
+  color: var(--text-dim);
+  line-height: 1.8;
+  font-size: 15.5px;
+  max-width: 62ch;
+  margin: 0 0 22px;
+}

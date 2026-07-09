@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0a0d0a;
+  --bg-raised: #0f130f;
+  --line: #1e251d;
+  --text: #cfe8d2;
+  --text-dim: #a9c2ab;
+  --muted: #66795f;
+  --accent: #8fe0a0;
+  --accent2: #e0b45b;
+
+  --font-body: ui-monospace, "SF Mono", "Cascadia Code", "JetBrains Mono", "Fira Code", monospace;
+  --font-display: var(--font-body);
+  --font-mono: var(--font-body);
+}
+
+:root[data-style="editorial"] {
+  --bg: #f3f4f1;
+  --bg-raised: #eceeea;
+  --line: #dcded9;
+  --text: #16181c;
+  --text-dim: #40444a;
+  --muted: #6a6e74;
+  --accent: #2c5f6f;
+  --accent2: #a6863e;
+
+  --font-body: ui-sans-serif, "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
